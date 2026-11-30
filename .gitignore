@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+scraping-env/
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
